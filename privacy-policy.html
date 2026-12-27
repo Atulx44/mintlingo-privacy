@@ -1,29 +1,230 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — MintLingo</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1e293b; background: #faf9f6; }
-    h1 { color: #065f46; }
-    h2 { color: #059669; margin-top: 28px; }
-    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="description" content="What the MintLingo app collects, why, who receives it, and how to delete your account.">
+<title>Privacy Policy – MintLingo</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9f6; --card: #ffffff; --ink: #1e293b; --muted: #475569;
+    --line: #e2e8f0; --accent: #047857; --button: #047857; --soft: #ecfdf5;
+    --bad: #b91c1c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a; --card: #1e293b; --ink: #f1f5f9; --muted: #cbd5e1;
+      --line: #334155; --accent: #6ee7b7; --button: #047857; --soft: #064e3b;
+      --bad: #fca5a5;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 44px 0 10px; }
+  h3 { font-size: 1.05rem; margin: 24px 0 4px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); margin-bottom: 24px; }
+  .short { background: var(--soft); border-radius: 14px; padding: 18px 20px 6px; }
+  nav { margin: 24px 0 0; }
+  nav a { display: inline-block; margin: 0 18px 8px 0; }
+  form {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 20px; margin-top: 16px;
+  }
+  label { display: block; font-weight: 600; margin: 0 0 6px; }
+  .hint { font-weight: 400; color: var(--muted); font-size: .92rem; }
+  input, select, textarea {
+    width: 100%; font: inherit; color: inherit; background: var(--bg);
+    border: 1px solid var(--muted); border-radius: 10px;
+    padding: 11px 12px; margin-bottom: 18px;
+  }
+  textarea { min-height: 120px; resize: vertical; }
+  button {
+    font: inherit; font-weight: 700; color: #fff; background: var(--button);
+    border: 0; border-radius: 10px; padding: 12px 24px; cursor: pointer;
+  }
+  button:disabled { opacity: .6; cursor: default; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .trap { position: absolute; left: -9999px; }
+  #form-status { margin: 14px 0 0; font-weight: 600; }
+  #form-status.bad { color: var(--bad); }
+</style>
 </head>
 <body>
-  <div class="card">
-    <h1>Privacy Policy for MintLingo</h1>
-    <p><strong>Effective Date:</strong> December 2026</p>
-    <p>MintLingo (<code>com.mintlingo.app</code>) is an offline-first Thai language learning application designed to respect your privacy.</p>
-    <h2>1. Information We Collect</h2>
-    <p><strong>We do not collect, transmit, sell, or store any personal data on external servers.</strong> MintLingo does not require account registration, analytics SDKs, advertising trackers, or internet connectivity to function.</p>
-    <h2>2. Local Device Storage</h2>
-    <p>Your learning progress—including completed lessons, XP points, daily study streak dates, starred phrases, and speaker preferences (Krub/Ka)—is stored locally on your device using Android SharedPreferences. Uninstalling the app deletes all local progress data.</p>
-    <h2>3. Children's Privacy</h2>
-    <p>Because MintLingo collects zero personal information from any user, it does not knowingly collect data from children under 13.</p>
-    <h2>4. Contact</h2>
-    <p>For questions regarding this Privacy Policy or app support, please contact the developer via the support email listed on the Google Play Store page.</p>
+<main>
+  <h1>MintLingo Privacy Policy</h1>
+  <p class="meta">Last updated 26 December 2026. Applies to the MintLingo app for Android (com.mintlingo.app), provided by MintLingo.</p>
+
+  <div class="short">
+    <p><strong>In short</strong></p>
+    <ul>
+      <li>You can learn without an account. Your progress then stays on your phone.</li>
+      <li>If you sign in, we store your account and progress so you can get them back on another phone.</li>
+      <li>Ads and crash reports use services from Google, which receive some information about your device.</li>
+      <li>We don't sell your personal information.</li>
+      <li>You can delete your account and its data at any time.</li>
+    </ul>
   </div>
+
+  <nav aria-label="On this page">
+    <a href="#collect">What we collect</a>
+    <a href="#delete-account">Delete your account</a>
+    <a href="#choices">Your choices</a>
+    <a href="#contact">Contact us</a>
+  </nav>
+
+  <h2 id="collect">What we collect and why</h2>
+
+  <h3>Learning without an account</h3>
+  <p>Your completed lessons, points, streak, starred phrases, review list and settings are saved on your phone. We don't receive them. If you use Android's own backup, Google may include them in the backup of your phone.</p>
+
+  <h3>If you create an account</h3>
+  <p>Accounts are optional. We use this information to sign you in, back up your progress and restore it on another phone.</p>
+  <ul>
+    <li><strong>Sign-in details:</strong> your email address and, if you sign up with email, your password, which Google's Firebase service handles. We can't see your password. If you use Google sign-in, we receive your name, email address and profile picture from Google.</li>
+    <li><strong>Profile:</strong> your name, username, avatar or Google profile picture, short bio, learning goal and level.</li>
+    <li><strong>Progress:</strong> completed lessons and tests, points, streak, starred phrases, review list, phrase check result, gems and lives.</li>
+    <li><strong>Technical details:</strong> Firebase also records your IP address and device type when you sign in, to keep accounts secure.</li>
+  </ul>
+
+  <h3>Ads</h3>
+  <p>MintLingo is free. Ads play only when you choose to watch one for a reward. They come from Google AdMob, which starts when the app opens so that an ad is ready. AdMob collects your IP address (which can show your general area), your device's advertising ID and other identifiers, how you interact with the app and ads, and technical information about how the app runs. Google uses this to show and measure ads and to prevent fraud. Where the law requires it, the app asks for your consent first.</p>
+  <p>Learn more about <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+
+  <h3>Crash reports</h3>
+  <p>If the app has a serious error, it sends a report through Firebase Crashlytics so that we can fix it. The report includes the error, the app version, your phone model and Android version, and a random number that identifies the installation. We don't add your name, email address or answers. Crash reports are on by default. You can turn them off in <strong>Profile &rarr; Settings &rarr; Send crash reports</strong>.</p>
+
+  <h3>Messages you send us</h3>
+  <p>When you use a contact form, we receive the name, topic and message you enter, your reply address if you give one, the course you are learning and the app version. A service called <a href="https://formsubmit.co/">FormSubmit</a> delivers the message to our inbox. We use it only to help you.</p>
+
+  <h3>What we don't collect</h3>
+  <p>We don't collect your precise location, contacts, messages or microphone recordings, and the app doesn't open your photos.</p>
+
+  <h2>Who receives your information</h2>
+  <p>We share information only with the services that make the app work:</p>
+  <ul>
+    <li><strong>Google Firebase:</strong> accounts, progress backup and crash reports. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
+    <li><strong>Google AdMob:</strong> ads. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+    <li><strong>FormSubmit:</strong> delivery of contact form messages.</li>
+  </ul>
+  <p>These companies may store information on servers outside your country. We may also share information if the law requires it.</p>
+
+  <h2>How we protect it</h2>
+  <p>Information is encrypted while it travels between the app and these services. No system is completely secure, so please use a strong password that you don't use anywhere else.</p>
+
+  <h2>How long we keep it</h2>
+  <ul>
+    <li><strong>On your phone:</strong> until you reset your progress, clear the app's data or uninstall the app.</li>
+    <li><strong>Account and progress:</strong> until you delete your account. Google may take up to 180 days to remove sign-in details from its backups.</li>
+    <li><strong>Crash reports:</strong> 90 days.</li>
+    <li><strong>Messages to us:</strong> until we no longer need them to help you.</li>
+    <li><strong>Ad information:</strong> held by Google under its own policy.</li>
+  </ul>
+
+  <h2 id="delete-account">Delete your account</h2>
+  <p>You can do this in two ways:</p>
+  <ul>
+    <li><strong>In the app:</strong> open <strong>Profile &rarr; Settings &rarr; Delete account</strong>.</li>
+    <li><strong>Without the app:</strong> use the <a href="#contact">form below</a>, choose "Delete my account" and enter the email address of your account. We may write to that address to check that the request is yours. We'll finish within 30 days.</li>
+  </ul>
+  <p>We delete your sign-in details, profile, picture, progress, starred phrases, review list and gems. This can't be undone. Crash reports aren't linked to your account and are removed after 90 days.</p>
+  <p>To delete only your progress and keep the account, use <strong>Reset Study Progress</strong> in Settings.</p>
+
+  <h2 id="choices">Your choices</h2>
+  <ul>
+    <li>Use MintLingo without an account.</li>
+    <li>Change your profile details in the app.</li>
+    <li>Turn off crash reports in Settings.</li>
+    <li>Change your ad consent in <strong>Settings &rarr; Ad privacy choices</strong>, where the law requires consent.</li>
+    <li>Reset or delete your advertising ID in your phone's Google settings.</li>
+    <li>Ask us for a copy of your information, or ask us to correct or delete it, using the form below.</li>
+  </ul>
+  <p>Depending on where you live, you may have more rights, including the right to complain to your data protection authority.</p>
+
+  <h2>Children</h2>
+  <p>MintLingo isn't aimed at children under 13, and we don't knowingly collect their personal information. If you think a child has given us information, tell us using the form below and we'll delete it.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we change how MintLingo handles information, we'll update this page and the date at the top. We'll tell you in the app about important changes.</p>
+
+  <h2 id="contact">Contact us</h2>
+  <p>Use this form for any privacy question or request. In the app, you can also use <strong>Profile &rarr; Settings &rarr; Contact Us</strong>.</p>
+
+  <form id="contact-form" action="https://formsubmit.co/2c04e0b3ac0493545c8e559206e98006" method="POST">
+    <label for="topic">What is this about?</label>
+    <select id="topic" name="topic">
+      <option>Privacy question</option>
+      <option value="Delete my account">Delete my account</option>
+      <option>Get a copy of my information</option>
+      <option>Something else</option>
+    </select>
+
+    <label for="name">Your name</label>
+    <input id="name" name="name" autocomplete="name" required maxlength="80">
+
+    <label for="email">Your email address <span class="hint">For account requests, use the one you sign in with.</span></label>
+    <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+
+    <label for="message">Message <span class="hint">Never send us your password.</span></label>
+    <textarea id="message" name="message" maxlength="3000"></textarea>
+
+    <p class="trap" aria-hidden="true"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+    <input type="hidden" name="_subject" value="[MintLingo] Website form">
+    <input type="hidden" name="_template" value="table">
+
+    <button type="submit">Send</button>
+    <p id="form-status" role="status"></p>
+  </form>
+</main>
+
+<script>
+  (function () {
+    var form = document.getElementById('contact-form');
+    var status = document.getElementById('form-status');
+    var button = form.querySelector('button');
+    if (!window.fetch || !window.FormData) return; // the plain form still works
+
+    function show(text, bad) {
+      status.textContent = text;
+      status.className = bad ? 'bad' : '';
+    }
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var data = {};
+      new FormData(form).forEach(function (value, key) { data[key] = value; });
+      if (data._honey) return;
+      delete data._honey;
+      data._replyto = data.email;
+      data._subject = '[MintLingo] ' + data.topic + ' (website)';
+      button.disabled = true;
+      show('Sending…');
+      fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function (reply) {
+        return reply.json().then(function (body) {
+          if (!reply.ok || String(body.success) !== 'true') throw new Error();
+        });
+      }).then(function () {
+        form.reset();
+        show('Thank you. We have your message and will reply by email.');
+      }).catch(function () {
+        show('Your message may not have been sent. Please check your connection and try again.', true);
+      }).then(function () { button.disabled = false; });
+    });
+  })();
+</script>
 </body>
 </html>
